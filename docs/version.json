@@ -1,0 +1,13 @@
+{
+  "versionCode": 10,
+  "versionName": "1.5.0",
+  "downloadUrl": "https://github.com/Pixlysoft/wallet-releases/releases/latest",
+  "notes": [
+    "New Savings page: save a fixed amount every month",
+    "New look in Light and Dark, and swipe to change tabs",
+    "Choose what counts in your average daily spend",
+    "Quicker, clearer way to add transactions",
+    "See your transactions by day, week or month"
+  ],
+  "minimumVersionCode": 0
+}
